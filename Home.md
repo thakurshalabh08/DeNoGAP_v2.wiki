@@ -19,17 +19,17 @@ Welcome to the DeNoGAP_v2 Tutorial
 `wget https://repo.continuum.io/miniconda/Miniconda2-latest-<OS>.sh`<br>
 `sh Miniconda2-latest-<OS>.sh`
 
-### Instructions to setup & install DeNoGAP2 ####
+**## ### Instructions to setup & install DeNoGAP2 ####**
 
 - Create a conda environment for DeNOGAP2
 
-conda create --name denogap2
+`conda create --name denogap2`<br>
 
 - Add channels for installing required programs & packages
 
-conda config --add channels defaults
-conda config --add channels conda-forge
-conda config --add channels bioconda
+`conda config --add channels defaults`<br>
+`conda config --add channels conda-forge`<br>
+`conda config --add channels bioconda`<br>
 
 - Install required programs and supporting packages in DeNoGAP2 conda environment
 
