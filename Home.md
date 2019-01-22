@@ -33,6 +33,9 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 **## - Install required programs and supporting packages in DeNoGAP2 conda environment**
 
-conda install --name denogap2 biopython blast hmmer mcl python-igraph sqlite maff
+`conda install --name denogap2 python=2.7`<br>
+`conda install --name denogap2 biopython hmmer blast mcl scipy sqlite mafft psutil`<br>
+
+
 
 
