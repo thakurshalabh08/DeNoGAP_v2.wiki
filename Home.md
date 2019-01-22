@@ -40,9 +40,13 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 ## **2. How to run DeNoGAP pipeline**
 
-- Activate DeNoGAP2 Conda environment
+- Activate DeNoGAP2 Conda environment:
 
-`source activate denogap2`
+`source activate denogap2`<br>
+
+- Run command:
+
+`python denogap_hmm.py`
 
 
 
