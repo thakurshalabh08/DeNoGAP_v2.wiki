@@ -15,7 +15,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 - Run following commands to install miniconda2:
 
 `mkdir miniconda2`
-cd miniconda2
+`cd miniconda2`
 wget https://repo.continuum.io/miniconda/Miniconda2-latest-<OS>.sh
 sh Miniconda2-latest-<OS>.sh
 
