@@ -1,6 +1,6 @@
 Welcome to the DeNoGAP_v2 Tutorial
 
-## ** * 1. INSTALLATION**
+## **1. INSTALLATION**
 
 **#### Perquisites required ####**
 
