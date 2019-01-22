@@ -1,7 +1,7 @@
 Welcome to the DeNoGAP_v2 Tutorial
 
 ## **INSTALLATION**
-***
+
 **#### Perquisites required ####**
 
 - Installation of DeNoGAP2 pipeline and programs used within it requires Miniconda2 & Python2.7 to be installed on the system.
