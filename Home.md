@@ -1,6 +1,6 @@
 Welcome to the DeNoGAP_v2 Tutorial
 
-## **INSTALLATION**
+## ** * 1. INSTALLATION**
 
 **#### Perquisites required ####**
 
@@ -38,7 +38,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 ***
 
-## **How to run DeNoGAP pipeline**
+## ** 2. How to run DeNoGAP pipeline**
 
 
 
