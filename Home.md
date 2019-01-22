@@ -19,7 +19,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 `wget https://repo.continuum.io/miniconda/Miniconda2-latest-<OS>.sh`<br>
 `sh Miniconda2-latest-<OS>.sh`
 
-**## ### Instructions to setup & install DeNoGAP2 ####**
+**### Instructions to setup & install DeNoGAP2 ####**
 
 - Create a conda environment for DeNOGAP2
 
@@ -31,7 +31,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 `conda config --add channels conda-forge`<br>
 `conda config --add channels bioconda`<br>
 
-**## - Install required programs and supporting packages in DeNoGAP2 conda environment**
+**### Install required programs and supporting packages in DeNoGAP2 conda environment**
 
 `conda install --name denogap2 python=2.7`<br>
 `conda install --name denogap2 biopython hmmer blast mcl scipy sqlite mafft psutil`<br>
