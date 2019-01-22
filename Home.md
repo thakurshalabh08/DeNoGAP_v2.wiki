@@ -38,7 +38,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 ***
 
-## **- How to run DeNoGAP pipeline**
+## **How to run DeNoGAP pipeline**
 
 
 
