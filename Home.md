@@ -31,7 +31,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 `conda config --add channels conda-forge`<br>
 `conda config --add channels bioconda`<br>
 
-- Install required programs and supporting packages in DeNoGAP2 conda environment
+## **- Install required programs and supporting packages in DeNoGAP2 conda environment**
 
 conda install --name denogap2 biopython blast hmmer mcl python-igraph sqlite maff
 
