@@ -1,6 +1,6 @@
 Welcome to the DeNoGAP_v2 Tutorial
 
-### ## **INSTALLATION**
+## **INSTALLATION**
 
 **#### Perquisites required ####**
 
@@ -36,7 +36,7 @@ Welcome to the DeNoGAP_v2 Tutorial
 `conda install --name denogap2 python=2.7`<br>
 `conda install --name denogap2 biopython hmmer blast mcl scipy sqlite mafft psutil`<br>
 
-## ### **- How to run DeNoGAP pipeline**
+## **- How to run DeNoGAP pipeline**
 
 
 
