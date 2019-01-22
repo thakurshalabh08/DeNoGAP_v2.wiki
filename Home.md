@@ -44,9 +44,11 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 `source activate denogap2`<br>
 
-- Run command:
+- Run Commands:
 
-`python denogap_hmm.py`
+To see help for running DeNoGAP type following command:
+
+`python denogap_hmm.py -h`
 
 
 
