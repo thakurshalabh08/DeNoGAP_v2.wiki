@@ -8,9 +8,9 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 - Download & install Minicona2 for Python2.7 on your system from here [Miniconda](https://conda.io/miniconda.html)
 
-- Miniconda installer for Mac users: https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
+- Miniconda installer for Mac users: [Miniconda (MacOS)](https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh)
 
-- Miniconda installer for Linux users: https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
+- Miniconda installer for Linux users: [Miniconda (Linux)](https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh)
 
 - Run following commands to install miniconda2:
 
