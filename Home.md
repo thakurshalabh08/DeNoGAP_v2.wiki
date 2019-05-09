@@ -4,20 +4,20 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 **#### Perquisites required ####**
 
-- Installation of DeNoGAP2 pipeline and programs used within it requires Miniconda2 & Python2.7 to be installed on the system.
+- Installation of DeNoGAP2 pipeline and programs used within it requires Miniconda3 & Python3.7 or above to be installed on the system.
 
-- Download & install Minicona2 for Python2.7 on your system from here [Miniconda](https://conda.io/miniconda.html)
+- Download & install Minicona3 for Python3.7 or above on your system from here [Miniconda](https://conda.io/miniconda.html)
 
-- Miniconda installer for Mac users: [Miniconda (MacOS)](https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh)
+- Miniconda installer for Mac users: [Miniconda (MacOS)](https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
 
-- Miniconda installer for Linux users: [Miniconda (Linux)](https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh)
+- Miniconda installer for Linux users: [Miniconda (Linux)](https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh)
 
-- Run following commands to install miniconda2:
+- Run following commands to install miniconda3:
 
-`mkdir miniconda2`<br>
-`cd miniconda2`<br>
-`wget https://repo.continuum.io/miniconda/Miniconda2-latest-<OS>.sh`<br>
-`sh Miniconda2-latest-<OS>.sh`
+`mkdir miniconda3`<br>
+`cd miniconda3`<br>
+`wget https://repo.continuum.io/miniconda/Miniconda3-latest-<OS>.sh`<br>
+`sh Miniconda3-latest-<OS>.sh`
 
 **### Instructions to setup & install DeNoGAP2 ####**
 
@@ -33,8 +33,8 @@ Welcome to the DeNoGAP_v2 Tutorial
 
 **### Install required programs and supporting packages in DeNoGAP2 conda environment**
 
-`conda install --name denogap2 python=2.7`<br>
-`conda install --name denogap2 biopython hmmer blast mcl scipy sqlite mafft psutil`<br>
+`conda install --name denogap2 python=3.7`<br>
+`conda install --name denogap2 biopython hmmer blast mcl scipy sqlite mafft psutil pandas`<br>
 
 ***
 
